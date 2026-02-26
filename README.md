@@ -49,3 +49,7 @@ Host myserver
 ```bash
 echo "hello" | nc -q0 127.0.0.1 22222
 ```
+
+## License
+
+MIT
